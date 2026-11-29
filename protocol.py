@@ -1,4 +1,3 @@
-"""Wire format and nonblocking simulation of an unreliable UDP channel."""
 
 from dataclasses import dataclass
 from enum import IntEnum
